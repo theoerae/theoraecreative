@@ -1,0 +1,291 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://use.typekit.net/cju2frz.css">
+        <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.30/dist/lenis.css">
+
+    </head>
+
+    <body>
+
+        <div class="header grid">
+
+            <div class="column column-1">
+                <p class="caption">
+                    <a href="#selected-works-2">Selected Works</a>
+                </p>
+            </div>
+
+            <div class="column column-2">
+                <p class="caption">
+                    <a href="#about-me-1">About Me</a>
+                </p>
+            </div>
+
+            <div class="column column-3">
+                <p class="caption">
+                    <a href="#contact-1">Contact</a>
+                </p>
+            </div>
+
+
+        </div>
+
+
+
+        <div class="hero grid">
+            <h3><span class="italic">Hello,</span> I'm Theo.</h3>
+            <h2>I make books, brands,<br>motion, websites, menus,<br>posters and more.</h2>
+            <div class="body-large">
+                <p>I'm a Te Whanganui-a-Tara Wellington-based creative with a bachelor's degree in visual communication design (and a master's in the works).</p>
+                <p>Check out my work and learn more about me below.</p>
+            </div>
+        </div>
+        <div class="selected-works grid">
+            <hr class="divider">
+            <div class="image-vertical-caption"  id="selected-works-1">
+                <div class="caption"> <span class="bold">Photo by Amber Jayne Bain.</span><br>Used with permission under license<br>to Massey University of New Zealand.</div>
+                <img id="selected-works-1-img" src="931125-massey_coca_day_3-print_studio_shot_1_0115.jpg">
+            </div>
+             <div class="image-vertical-caption"  id="selected-works-2">
+                <h1>Selected Works</h1>
+                <hr>
+                <div class="caption"> <span class="bold">Photo by Amber Jayne Bain.</span><br>Used with permission under license<br>to Massey University of New Zealand.</div>
+                <img id="selected-works-2-img" src="931102-massey_coca_day_3-print_studio_shot_4_0513.webp">
+            </div>
+            <div class="toc">
+                <div id="selected-works-toc-column-1">
+                         <div class="toc-column">
+                         <h3>Editorial Design</h3>
+                            <div class="project-info">
+                                <img src="931102-massey_coca_day_3-print_studio_shot_4_0513.webp">
+                                <hr>
+                               <a href=""><h4>Editorial Design <br>& Production</h4></a>
+                                <div class="project-data">
+                                         <div class="caption year">2026</div>
+                                     <div class="caption"><span class="bold">Student Project</span><br>222.367</div>
+                                     <hr>
+                                </div>
+                            </div>
+                            <div class="project-info">
+                                <img src="931102-massey_coca_day_3-print_studio_shot_4_0513.webp">
+                                 <a href=""><h4>Type & Image Systems</h4></a>
+                                 <div class="project-data">
+                                          <div class="caption year">2025</div>
+                                         <div class="caption"><span class="bold">Student Project</span><br>222.263</div>
+                                      <hr>
+                                 </div>  
+                                    
+                            </div>
+                            <div class="project-info">
+                                <img src="931102-massey_coca_day_3-print_studio_shot_4_0513.webp">
+                                 <a href=""><h4>The Realm Hataitai</h4></a>
+                                 <div class="project-data">
+                                          <div class="caption year">2026</div>
+                                         <div class="caption"><span class="bold">Freelance Project</div>
+                                    <hr> 
+
+                               </div> 
+                                    
+                            </div>
+                        </div>
+                </div>
+
+                <div id="selected-works-toc-column-2">
+                         <div class="toc-column">
+                         <h3>Brand Design</h3>
+                            <div class="project-info">
+                               <a href=""><h4>He Kanohi Kitea<br>Exposure Exhibition</h4></a>
+                                <div class="project-data">
+                                         <div class="caption year">2026</div>
+                                     <div class="caption"><span class="bold">Paid Internship</span></div>
+                                </div>
+                            </div>
+                            <div class="project-info">
+                                 <a href=""><h4>Museum of Sound Aotearoa</h4></a>
+                                 <div class="project-data">
+                                          <div class="caption year">2026</div>
+                                         <div class="caption"><span class="bold">Student Project</span><br>222.368</div>
+                               </div>  
+                            </div>
+                            <div class="project-info">
+                                 <a href=""><h4>Seashell Story</h4></a>
+                                 <div class="project-data">
+                                          <div class="caption year">2026</div>
+                                         <div class="caption"><span class="bold">Freelance Project</div>
+                               </div>  
+                            </div>
+                            <div class="project-info">
+                                 <a href=""><h4>ChoreBro</h4></a>
+                                 <div class="project-data">
+                                          <div class="caption year">2026</div>
+                                         <div class="caption"><span class="bold">Student Project</div>
+                               </div>  
+                            </div>
+                        </div>
+                </div>
+
+                <div id="selected-works-toc-column-3">
+                         <div class="toc-column">
+                         <h3>Photography</h3>
+                            <div class="project-info">
+                               <a href=""><h4>Visualising Information</h4></a>
+                                <div class="project-data">
+                                         <div class="caption year">2025</div>
+                                     <div class="caption"><span class="bold">Student Project</span><br>222.264</div>
+                                </div>
+                            </div>
+                            <h3>Printmaking <br>& Letterpress</h3>
+                            <div class="project-info">
+                                 <a href=""><h4>Printmaking</h4></a>
+                                 <div class="project-data">
+                                          <div class="caption year">2024</div>
+                                         <div class="caption"><span class="bold">Student Project</span><br>222.204</div>
+                               </div>  
+                            </div>
+                            <div class="project-info">
+                                 <a href=""><h4>Letterpress</h4></a>
+                                 <div class="project-data">
+                                          <div class="caption year">2026</div>
+                                         <div class="caption"><span class="bold">Student Project</span><br>197.332</div>
+                               </div>  
+                            </div>
+                        </div>
+                </div>
+                
+               
+
+            </div>
+        </div>
+
+        <div class="about-me grid">
+            <hr class="divider">
+
+            <div class="image-vertical-caption"  id="about-me-1">
+                <h1>About Me</h1>
+                <hr>
+                <div class="caption"> <span class="bold">Photo by Amber Jayne Bain.</span><br>Used with permission under license<br>to Massey University of New Zealand.</div>
+                <img id="about-me-1-img" src="TheoHeadshotBlackBG.png">
+            </div>
+
+
+
+
+
+
+
+            <div class="about-me-info">
+                <div class="bio">    
+                            <h3><span class="italic">Hello,</span> I'm Theo.</h3>
+                    <div class="container-wrap">    
+                            <div class="caption caption-wrap">The <span class="italic">h</span> is silent, so it sounds like 'Tee-oh'.</div>
+                            <div class="body-large">
+                                <p>I'm a postgraduate visual communication design student with a passion for print, layout, type, photo and language. I pride myself on my keen eye for detail and I can't do without a grid system (as you can see).</p>
+                            </div>
+                    </div>         
+                            <div class="body-small">
+                                <p>When I'm not skipping around the Adobe Creative Cloud you'll find me shaking cocktails behind a bar, playing around at the collection of instruments in my living room corner, or on a late-night run with my treasured AirPods in.</p>
+                            </div>
+                </div>            
+                            <h3>Education</h3>
+                                <h4>Master of Design</h4>
+                                <div class="edu-data">
+                                    <div class="caption year"><span class="bold">2027</span><br>(ongoing)</div>
+                                    <div class="caption">Toi Rauwhārangi College of Creative Arts | Massey University Te Kunenga ki Pūrehuroa</div>
+                                    <div class="body-small">
+                                        <p>Next year I'm planning on undertaking a Master of Design at Massey University College of Creative Arts, Wellington.</p>
+                                    </div>
+                                </div>
+                                <h4>Bachelor of Design</h4>
+                                <div class="edu-data">
+                                    <div class="caption year"><span class="bold">2024–2026</span></div>
+                                    <div class="caption">Toi Rauwhārangi College of Creative Arts | Massey University Te Kunenga ki Pūrehuroa</div>
+                                    <div class="body-small">
+                                        <p>I graduated from Massey University College of Creative Arts with a Bachelor of Design, majoring in Visual Communication and with an 8.6 GPA.</p>
+                                    </div>
+                                </div>  
+                                 
+            </div>
+            
+            
+        </div>
+
+        <div class="contact grid">
+            
+            <hr class="divider">
+            
+            <div class="contact-info" id="contact-1">
+                <h1>Contact</h1>
+                <div class="CTA">
+                    <h4>Ready to take on what's next?</h4>
+                    <h3>I'm ready to hear from you.</h3>
+                </div>    
+              
+                <div class="contact-data">
+                    <div class="caption">
+                        <p>phone
+                            <br>
+                            email
+                        </p>
+
+                    </div>
+                    <div class="body-large">
+                        <p>+642109024441
+                            <br>
+                           <span class="hanging">hello@theoraecreative.nz</span>
+                        </p>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="footer grid">
+
+            <div class="column column-1">
+                <p class="caption bold">
+                    Stay in Touch
+                </p>
+                <p class="caption">
+                    <a href="https://www.instagram.com/theoraecreative/" target="blank">Instagram</a>
+                    <br>
+                    <a href="https://www.instagram.com/theoraecreative/" target="blank">Linkedin</a>
+                </p>
+            </div>
+
+            <div class="column column-2">
+                <p class="caption bold">
+                    Contact
+                </p>
+                <p class="caption">
+                    <span class="hanging">+642109024441</span>
+                    <br>
+                    hello@theoraecreative.nz
+                </p>
+            </div>
+
+            <div class="column column-3">
+                <p class="caption">
+                    Copyright © Theo Rae 2027
+                </p>
+            </div>
+
+
+        </div>
+
+
+<script src="https://unpkg.com/lenis@1.3.30/dist/lenis.min.js"></script>
+<script>
+  window.addEventListener('load', () => {
+    const lenis = new Lenis({
+      autoRaf: true,
+      lerp: 0.05, // Lower (e.g., 0.05) = heavier inertia; higher (e.g., 0.15) = snappier
+      wheelMultiplier: 1,
+      touchMultiplier: 1,
+      anchors: true // Enables smooth scrolling for anchor links (#section)
+    });
+  });
+</script>
+    </body>
+</html>
